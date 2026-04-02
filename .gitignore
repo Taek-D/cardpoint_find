@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.claude/
+.omc/
+.playwright-mcp/
+*.local
+.DS_Store

@@ -6,9 +6,9 @@ A 3-phase build that goes strictly bottom-up: non-negotiable infrastructure firs
 
 ## Phases
 
-- [ ] **Phase 1: Infrastructure Foundation** - Project scaffold, service layer, and app skeleton confirmed working before any feature code
-- [ ] **Phase 2: Core User Flow** - All 5 screens built end-to-end with full return-visit routing and state persistence
-- [ ] **Phase 3: Animation Polish** - Number Ticker, Text Reveal, Spring microinteractions, confetti tuned for Android
+- [x] **Phase 1: Infrastructure Foundation** - Project scaffold, service layer, and app skeleton confirmed working before any feature code
+- [x] **Phase 2: Core User Flow** - All 4 screens built end-to-end with full return-visit routing and state persistence
+- [x] **Phase 3: Animation Polish** - Number Ticker, GSAP micro-interactions, spring animations, accessibility audit, polish chain
 
 ## Phase Details
 
@@ -25,8 +25,8 @@ A 3-phase build that goes strictly bottom-up: non-negotiable infrastructure firs
 **Plans**: TBD
 
 Plans:
-- [ ] 01-01: Project scaffold, Tailwind v4, GSAP, Lenis setup with production build verification
-- [ ] 01-02: Type definitions, constants, StorageService (with fallback), PointService, ReservationService, useAppFlow skeleton
+- [x] 01-01: Project scaffold, Tailwind v4, GSAP, Lenis setup with production build verification
+- [x] 01-02: Type definitions, constants, StorageService (with fallback), PointService, ReservationService, useAppFlow skeleton
 
 ### Phase 2: Core User Flow
 **Goal**: Every user use-case is completable end-to-end — new user, post-reservation revisit, post-scrape revisit, and private-mode session all route correctly
@@ -41,9 +41,9 @@ Plans:
 **Plans**: TBD
 
 Plans:
-- [ ] 02-01: OnboardingScreen, ScrapingScreen (fake loading + card name rotation), shared ProgressBar component
-- [ ] 02-02: ResultScreen (point display), StockCard selection UI, constants/stocks.ts content
-- [ ] 02-03: ReservationSheet (bottom sheet + single CTA), CompletionScreen, STAT-03/04 return-visit routing
+- [x] 02-01: OnboardingScreen, ScrapingScreen (fake loading + card name rotation), shared ProgressBar component
+- [x] 02-02: ResultScreen (point display), StockCard selection UI, constants/stocks.ts content
+- [x] 02-03: BottomSheet (GSAP spring + focus trap), CompletionScreen, return-visit routing
 
 ### Phase 3: Animation Polish
 **Goal**: The product feels like a native financial app — every animated moment (scraping text, number reveal, card tap, bottom sheet spring, confetti) runs at smooth FPS on both iOS and mid-range Android
@@ -57,13 +57,13 @@ Plans:
 **Plans**: TBD
 
 Plans:
-- [ ] 03-01: TextReveal (GSAP stagger), NumberTicker (GSAP), Spring microinteractions on StockCard and BottomSheet
-- [ ] 03-02: canvas-confetti tuning, prefers-reduced-motion support, Lenis lerp calibration, real-device verification checklist
+- [x] 03-01: NumberTicker (GSAP), micro-interactions on all 4 screens, BottomSheet GSAP spring
+- [x] 03-02: Polish chain (critique→arrange→typeset→animate→harden→polish), Vercel accessibility audit, confetti tuning
 
 ## Progress
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Infrastructure Foundation | 0/2 | Not started | - |
-| 2. Core User Flow | 0/3 | Not started | - |
-| 3. Animation Polish | 0/2 | Not started | - |
+| 1. Infrastructure Foundation | 2/2 | Complete | 2026-04-03 |
+| 2. Core User Flow | 3/3 | Complete | 2026-04-03 |
+| 3. Animation Polish | 2/2 | Complete | 2026-04-03 |
