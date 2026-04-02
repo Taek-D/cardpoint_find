@@ -93,13 +93,39 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| — | — | — |
+| INFR-01 | Phase 1 | Pending |
+| INFR-02 | Phase 1 | Pending |
+| INFR-03 | Phase 1 | Pending |
+| INFR-04 | Phase 1 | Pending |
+| INFR-05 | Phase 1 | Pending |
+| STAT-01 | Phase 1 | Pending |
+| STAT-02 | Phase 1 | Pending |
+| SCRL-01 | Phase 1 | Pending |
+| ONB-01 | Phase 2 | Pending |
+| ONB-02 | Phase 2 | Pending |
+| SCRP-01 | Phase 2 | Pending |
+| SCRP-02 | Phase 2 | Pending |
+| RSLT-01 | Phase 2 | Pending |
+| RSLT-03 | Phase 2 | Pending |
+| INVS-01 | Phase 2 | Pending |
+| INVS-03 | Phase 2 | Pending |
+| DOOR-01 | Phase 2 | Pending |
+| DOOR-02 | Phase 2 | Pending |
+| DOOR-03 | Phase 2 | Pending |
+| DOOR-04 | Phase 2 | Pending |
+| STAT-03 | Phase 2 | Pending |
+| STAT-04 | Phase 2 | Pending |
+| SCRL-02 | Phase 2 | Pending |
+| SCRP-03 | Phase 3 | Pending |
+| RSLT-02 | Phase 3 | Pending |
+| INVS-02 | Phase 3 | Pending |
+| DOOR-05 | Phase 3 | Pending |
 
 **Coverage:**
 - v1 requirements: 27 total
-- Mapped to phases: 0
-- Unmapped: 27 ⚠️
+- Mapped to phases: 27
+- Unmapped: 0 ✓
 
 ---
 *Requirements defined: 2026-04-03*
-*Last updated: 2026-04-03 after initial definition*
+*Last updated: 2026-04-03 after roadmap creation — traceability complete*
